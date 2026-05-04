@@ -45,7 +45,7 @@ A Python script that reads songs from a CSV file and automatically adds them to 
 ### Step 1: Clone or Download the Project
 
 ```bash
-cd data_ex
+cd <folder_name>
 ```
 
 ### Step 2: Install Dependencies
