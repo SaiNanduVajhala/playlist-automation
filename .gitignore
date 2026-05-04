@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Log files
+spotify_insertion_log.txt
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datasets
+playlist.csv
